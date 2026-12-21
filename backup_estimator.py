@@ -23,3 +23,5 @@ if total <= storage:
     print("The backup fits.")
 else:
     print("The backup does NOT fit.")
+if total <= storage and storage - total < storage * 0.1:
+    print("Warning: less than 10% free space will remain.")
